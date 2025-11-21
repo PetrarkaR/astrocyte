@@ -1,0 +1,17 @@
+{
+  "token": "BXSLaSrYOEtGSuJJMQoANCZ5EIyRlaQ0REPHvkRUWbIxKyeGPC",
+  "readwiseDir": "Readwise",
+  "frequency": "60",
+  "triggerOnLoad": true,
+  "isSyncing": false,
+  "lastSyncFailed": false,
+  "lastSavedStatusID": 23155707,
+  "currentSyncStatusID": 0,
+  "refreshBooks": false,
+  "booksToRefresh": [],
+  "failedBooks": [],
+  "booksIDsMap": {
+    "Readwise/Books/Deep Learning With Python.md": "56390018"
+  },
+  "reimportShowConfirmation": true
+}

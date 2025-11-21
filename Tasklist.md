@@ -6,7 +6,7 @@ kanban-plugin: board
 
 ## Academics
 
-- [ ] Hold over 80% attendance
+- [x] Hold over 80% attendance
 - [ ] Pass 3 exams in January
 - [ ] Get the student paper done and internship done.
 
@@ -24,6 +24,9 @@ kanban-plugin: board
 
 - [x] Have a team meeting before the interview
 - [x] Interview, prepare @{2025-11-18} @@{16:00}
+- [ ] Prepare the team for kick-off
+- [ ] Buy the Li-Po batteries from the email
+- [ ] Receive the car model and begin working on the startup code.
 
 
 
